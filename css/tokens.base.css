@@ -1,0 +1,28 @@
+/* mobbin.com — Dark Mode & Tech
+   Variáveis extraídas pelo Trato Fino. Em caso de dúvida, vale o DESIGN.md. */
+:root {
+  --color-bg: #141414; /* fundo da página */
+  --color-surface: #000000; /* cartões e painéis */
+  --color-surface-2: #121212; /* área rebaixada ou selecionada */
+  --color-text: #ffffff;
+  --color-text-muted: #707070; /* texto de apoio */
+  --color-border: #333333;
+  --color-primary: #0066ff; /* botão principal */
+  --color-on-primary: #ffffff; /* texto sobre o botão */
+  --color-primary-text: #1f78ff; /* a cor principal quando vira texto ou link */
+
+  /* A letra original dos títulos é M Saans. Hanken Grotesk é a substituta grátis. */
+  --font-display: "Hanken Grotesk", system-ui, sans-serif;
+  /* A letra original dos textos é M Saans. Hanken Grotesk é a substituta grátis. */
+  --font-body: "Hanken Grotesk", system-ui, sans-serif;
+  --font-display-weight: 652;
+  --font-display-tracking: -0.01em;
+  --font-display-case: none;
+  --font-hero-size: clamp(36px, 7vw, 80px);
+
+  --radius-button: 999px;
+  --radius-card: 24px;
+  --border-width: 1px;
+  --shadow-card: 0 1px 2px rgba(0,0,0,.06), 0 14px 32px -14px rgba(0,0,0,0.6);
+  --shadow-button: 0 1px 2px rgba(0,0,0,.16);
+}
