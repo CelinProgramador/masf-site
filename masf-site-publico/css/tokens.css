@@ -1,0 +1,77 @@
+/* MASF — tokens baseados no pacote Trato Fino / Mobbin Dark Mode & Tech.
+   A paleta de ação foi adaptada ao vermelho presente no logotipo MASF. */
+:root {
+  /* Cores */
+  --color-bg: #141414;
+  --color-surface: #000000;
+  --color-surface-2: #121212;
+  --color-surface-elevated: #404040;
+  --color-text: #ffffff;
+  --color-text-muted: #ADADAD;
+  --color-text-subtle: #707070;
+  --color-border: #333333;
+  --color-border-strong: #404040;
+  --color-primary: #B2142B;
+  --color-primary-hover: #C51A35;
+  --color-on-primary: #ffffff;
+  --color-primary-text: #D52B45;
+  --color-light: #ffffff;
+  --color-light-text: #141414;
+  --color-light-muted: #555555;
+  --color-light-border: #D5D5D5;
+  --color-success: #B8D8C0;
+  --color-error: #FF9A9A;
+
+  /* Tipografia */
+  --font-display: "Hanken Grotesk", system-ui, sans-serif;
+  --font-body: "Hanken Grotesk", system-ui, sans-serif;
+  --font-display-weight: 652;
+  --font-heading-weight: 600;
+  --font-emphasis-weight: 456;
+  --font-body-weight: 400;
+  --font-display-tracking: -0.01em;
+  --font-label-tracking: 0.014em;
+  --font-hero-size: clamp(2.25rem, 6.2vw, 5rem);
+  --font-section-size: clamp(2rem, 4.1vw, 3.5rem);
+  --font-heading-size: clamp(1.5rem, 2.3vw, 2rem);
+  --font-body-size: 1rem;
+  --font-label-size: 0.875rem;
+  --font-caption-size: 0.875rem;
+  --line-tight: 1;
+  --line-heading: 1.12;
+  --line-body: 1.5;
+  --line-label: 1.429;
+
+  /* Espaçamento */
+  --space-1: 0.5rem;
+  --space-2: 1rem;
+  --space-3: 1.5rem;
+  --space-4: 2rem;
+  --space-5: 3rem;
+  --space-6: 4rem;
+  --space-7: 5rem;
+  --space-8: 6.5rem;
+  --page-gutter: clamp(1.5rem, 6.5vw, 6.5rem);
+  --content-width: 88rem;
+  --reading-width: 42rem;
+
+  /* Formas e profundidade */
+  --radius-button: 9999px;
+  --radius-input: 1rem;
+  --radius-card: 1.5rem;
+  --border-width: 1px;
+  --shadow-card: 0 1px 2px rgba(0, 0, 0, 0.06), 0 14px 32px -14px rgba(0, 0, 0, 0.6);
+  --shadow-inset: inset 0 1px 2px rgba(0, 0, 0, 0.28);
+  --shadow-button: 0 1px 2px rgba(0, 0, 0, 0.16);
+
+  /* Controles e movimento */
+  --control-height: 3rem;
+  --control-height-large: 3.5rem;
+  --focus-width: 2px;
+  --focus-offset: 3px;
+  --transition-fast: 160ms ease;
+  --transition-normal: 240ms ease;
+  --nav-height: 5.5rem;
+  --section-space: clamp(4.5rem, 8vw, 7rem);
+  --hero-space: clamp(4rem, 7vw, 6rem);
+}
